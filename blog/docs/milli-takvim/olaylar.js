@@ -283,6 +283,7 @@ window.MILLI_TAKVIM_EVENTS = [
             { label: "Corporal Seyit (Seyit Onbaşı)", url: "https://www.awm.gov.au/collection/A05301", publisher: "Australian War Memorial" }
         ]
     },
+    { date: "12-02", year: 1888, title: "Vatan Şairi Namık Kemal", description: "Ömrünü vatan, millet ve hürriyet davasına adayan; sürgünlerde dahi kalemiyle Türk milletinin uyanışına ışık tutan Vatan Şairi, Mustafa Kemal'in hislerimin babası dediği Namık Kemal, Görev yaptığı Sakız Adası'nda 47 yaşında hayata veda etmiş ve vasiyeti üzerine Rumeli fatihi Şehzade Süleyman Paşa'nın Bolayır'daki türbesinin yanına defnedilmiştir. Aziz Ruhu Şâd Olsun.", category: "anma" },
     {
         date: "12-05",
         year: 1934,
