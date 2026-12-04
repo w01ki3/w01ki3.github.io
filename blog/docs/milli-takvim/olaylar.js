@@ -284,6 +284,7 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     { date: "12-02", year: 1888, title: "Vatan Şairi Namık Kemal", description: "Ömrünü vatan, millet ve hürriyet davasına adayan; sürgünlerde dahi kalemiyle Türk milletinin uyanışına ışık tutan Vatan Şairi, Mustafa Kemal'in hislerimin babası dediği Namık Kemal, Görev yaptığı Sakız Adası'nda 47 yaşında hayata veda etmiş ve vasiyeti üzerine Rumeli fatihi Şehzade Süleyman Paşa'nın Bolayır'daki türbesinin yanına defnedilmiştir. Aziz Ruhu Şâd Olsun.", category: "anma" },
+    { date: "12-04", year: 2007, title: "Şehit Sinan Eroğlu", description: "Şırnak Küpeli Dağı'nda pkk terör örgütü mensuplarıyla girilen çatışmada Topçu Yüzbaşı Sinan Eroğlu şehit olmuştur. Aziz Ruhu Şâd Olsun.", category: "anma" },
     {
         date: "12-05",
         year: 1934,
