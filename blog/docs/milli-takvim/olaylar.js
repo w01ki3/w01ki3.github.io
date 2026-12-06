@@ -351,6 +351,17 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     { date: "12-19", year: 2009, title: "Ali Tatar", description: "Kumpas davaları sürecinde haksızlığa uğrayarak hayatına son veren Deniz Yarbay Ali Tatar. Aziz Ruhu Şâd Olsun.", category: "anma" },
+    {
+        date: "12-21",
+        year: 2016,
+        title: "Bülent Albayrak ve 16 Kahraman",
+        description: "DEAŞ terör örgütünün elindeki El Bab'ın özgürleştirilmesi sırasında, ilçenin hakim noktalarından Şeyh Akil Tepesi'nde yaşanan çatışmada, Özel Kuvvetler Komutanlığı'nda görevli Piyade Binbaşı Bülent Albayrak'ın da aralarında bulunduğu 16 askerimiz şehit düştü. Aziz şehitlerimiz: Ökkeş Karaca, Furkan Yavaş, Önder Pınar, Göktan Özüpek, Okan Altıparmak, Ömercan Yekebağcı, Burak Boz, Ali Yılmaz, Oktay Durak, Akın Acar, Ferhat Demir, Hasan Kavuz, Mehmet Kökkaya, Osman Çelik ve Ali Sezai Yalçın. Çatışmanın yaşandığı tepe, kahraman şehitlerimiz adına 'Albayrak Tepesi' olarak anıldı. Aziz Ruhları Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Binbaşı Bülent Albayrak da El Bab'da şehit düştü", url: "https://www.hurriyet.com.tr/gundem/binbasi-bulent-albayrak-da-el-babda-sehit-dustu-40314231", publisher: "Hürriyet" },
+            { label: "El Bab'ta şehit sayısı 16'ya yükseldi", url: "https://www.sozcu.com.tr/son-dakika-el-babta-sehit-sayisi-16ya-yukseldi-wp1580480", publisher: "Sözcü" },
+        ]
+    },
     { date: "12-22", year: 2023, title: "Şehit Teğmen Ramazan Günay", description: "Pençe-Kilit Operasyonu bölgesinde terör örgütü PKK mensupları ile girilen çatışmada şehit düşen kahraman subayımız Piyade Teğmen Ramazan Günay. Aziz Ruhu Şâd Olsun.", category: "anma" },
     {
         date: "12-22",
