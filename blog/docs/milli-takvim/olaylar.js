@@ -297,6 +297,18 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     {
+        date: "12-07",
+        year: 1979,
+        title: "Prof. Dr. Cavit Orhan Tütengil",
+        description: "İstanbul Üniversitesi İktisat Fakültesi Sosyoloji Enstitüsü Başkanı Prof. Dr. Cavit Orhan Tütengil; yurt dışındaki Türkçe yayınların arkasındaki siyasi örgütlenmeleri, finans kaynaklarını ve dış devletlerin nüfuz politikalarını kapsamlı biçimde inceleyen önemli bir insanımızdı. 7 Aralık 1979 sabahı İstanbul Levent'te evinden üniversiteye giderken teröristlerin silahlı saldırısı sonucu 58 yaşında şehit edildi. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Cavit Orhan Tütengil", url: "https://teis.yesevi.edu.tr/madde-detay/cavit-orhan-tutengil", publisher: "Türk Edebiyatı İsimler Sözlüğü – Ahmet Yesevi Üniversitesi" },
+            { label: "“Yeni Osmanlılar”dan Bu Yana İngiltere’de Türk Gazeteciliği 1867-1967", url: "https://www.iskultur.com.tr/yeni-osmanlilardan-bu-yana-ingilterede-turk-gazeteciligi.aspx", publisher: "Cavit Orhan Tütengil – Türkiye İş Bankası Kültür Yayınları" },
+            { label: "Prof. Dr. Cavit Orhan Tütengil Bibliyografyası PDF", url: "https://dergipark.org.tr/tr/download/article-file/101188", publisher: "Sami Nabi Özerdim & Perran Özben – Sosyoloji Konferansları (XVIII, 1980, ss. 163-200)" },
+        ]
+    },
+    {
         date: "12-10",
         year: 2016,
         title: "Beşiktaş Vodafone Park Saldırısı",
