@@ -309,6 +309,18 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     {
+        date: "12-08",
+        year: 2025,
+        title: "Şehit Emre Albayrak",
+        description: "İstanbul Çekmeköy'de bir adrese düzenlenen narkotik operasyonu sırasında evin içinden açılan ateş sonucu ağır yaralanan İstanbul İl Emniyet Müdürlüğü Özel Harekât Şube Müdürlüğü'nde görevli 27 yaşındaki polis memuru Emre Albayrak, kaldırıldığı hastanede tüm müdahalelere rağmen kurtarılamayarak şehit oldu. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Şehit Polis Memuru Emre Albayrak", url: "https://www.egm.gov.tr/sehit-polis-memuru-emre-albayrak", publisher: "T.C. Emniyet Genel Müdürlüğü" },
+            { label: "Çekmeköy'de eve düzenlenen narkotik operasyonunda ağır yaralanan polis şehit oldu", url: "https://www.aa.com.tr/tr/gundem/cekmekoyde-eve-duzenlenen-narkotik-operasyonunda-agir-yaralanan-polis-sehit-oldu/3764801", publisher: "Anadolu Ajansı" },
+            { label: "İstanbul'da narkotik operasyonunda şehit olan polis memuru Albayrak memleketi Samsun'da defnedildi", url: "https://www.aa.com.tr/tr/gundem/istanbulda-narkotik-operasyonunda-sehit-olan-polis-memuru-albayrak-memleketi-samsunda-defnedildi/3766595", publisher: "Anadolu Ajansı" },
+        ]
+    },
+    {
         date: "12-10",
         year: 2016,
         title: "Beşiktaş Vodafone Park Saldırısı",
