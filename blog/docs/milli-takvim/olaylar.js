@@ -321,6 +321,30 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     {
+        date: "12-09",
+        year: 2019,
+        title: "Şehit Esma Çevik ve Şehit Kemal Sayar",
+        description: "Şırnak'ın İdil ilçesinde, PKK'lı teröristlerce tuzaklanan EYP patlaması sonucu 2 kahraman askerimiz şehit düştü: Jandarma Astsubay Üstçavuş Esma Çevik ve Jandarma Uzman Çavuş Kemal Sayar. Aziz Ruhları Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Taziye Mesajı", url: "https://www.icisleri.gov.tr/taziye-mesaji-09122019", publisher: "T.C. İçişleri Bakanlığı" },
+            { label: "Şehit Astsubay Esma Çevik Son Yolculuğuna Uğurlandı", url: "https://istanbul.gov.tr/sehit-astsubay-esma-cevik-son-yolculuguna-ugurlandi", publisher: "T.C. İstanbul Valiliği" },
+            { label: "Şehitlerimizi Uğurluyoruz", url: "https://www.aa.com.tr/tr/turkiye/sehitlerimizi-ugurluyoruz/1669355", publisher: "Anadolu Ajansı" },
+        ]
+    },
+    {
+        date: "12-09",
+        year: 2024,
+        title: "Isparta Helikopter Kazası Şehitleri",
+        description: "Isparta'nın Keçiborlu ilçesinde, Kara Havacılık Okulu'na ait iki askeri helikopterin kaza kırıma uğraması sonucu 6 kahraman askerimiz şehit düştü: Isparta Kara Havacılık Okul Komutanı Tuğgeneral İsa Baydilli, Teğmen Mustafa Atakan Dut, Teğmen Tunahan Dağlı, Teğmen Ceyhun Kalyoncu, Astsubay Kıdemli Çavuş Hüseyin İpek ve Astsubay Çavuş Taha Nergiz. Aziz Ruhları Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Isparta'da Kaza Kırıma Uğrayan Helikopter ile İlgili Açıklama", url: "https://www.msb.gov.tr/SlaytHaber/5e176254d9de457fa3ce11f6de33eaf0", publisher: "T.C. Millî Savunma Bakanlığı" },
+            { label: "Kahraman Şehitlerimiz Memleketlerine Uğurlandı", url: "https://isparta.gov.tr/101224", publisher: "T.C. Isparta Valiliği" },
+            { label: "Isparta'da askeri helikopterin düşmesi sonucu 6 asker şehit oldu", url: "https://www.aa.com.tr/tr/gundem/ispartada-askeri-helikopterin-dusmesi-sonucu-6-asker-sehit-oldu/3418803", publisher: "Anadolu Ajansı" },
+        ]
+    },
+    {
         date: "12-10",
         year: 2016,
         title: "Beşiktaş Vodafone Park Saldırısı",
@@ -330,6 +354,16 @@ window.MILLI_TAKVIM_EVENTS = [
             { label: "İstanbul'da terör saldırısı", url: "https://www.aa.com.tr/tr/gunun-basliklari/istanbulda-teror-saldirisi/703506", publisher: "Anadolu Ajansı" },
             { label: "İstanbul Beşiktaş'ta terör saldırısı", url: "https://www.trthaber.com/haber/turkiye/istanbul-besiktasta-teror-saldirisi-287405.html", publisher: "TRT Haber" },
             { label: "İstanbul Vodafone Arena saldırısı: 44 kişi hayatını kaybetti", url: "https://www.bbc.com/turkce/haberler-turkiye-38278551", publisher: "BBC Türkçe" }
+        ]
+    },
+    {
+        date: "12-11",
+        year: 1993,
+        title: "Şehit İdari Ataşe Çağlar Yücel",
+        description: "Bağdat Büyükelçiliğimiz İdari Ataşesi Çağlar Yücel, 11 Aralık 1993'te Bağdat'ta aracının içinde uğradığı silahlı saldırı sonucu şehit edildi. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Şehit İdari Ataşe Çağlar Yücel", url: "https://motormeslek.meb.k12.tr/icerikler/sehitidariatasecaglaryucel_3143151.html", publisher: "T.C. Millî Eğitim Bakanlığı" },
         ]
     },
     {
