@@ -284,6 +284,17 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     { date: "12-02", year: 1888, title: "Vatan Şairi Namık Kemal", description: "Ömrünü vatan, millet ve hürriyet davasına adayan; sürgünlerde dahi kalemiyle Türk milletinin uyanışına ışık tutan Vatan Şairi, Mustafa Kemal'in hislerimin babası dediği Namık Kemal, Görev yaptığı Sakız Adası'nda 47 yaşında hayata veda etmiş ve vasiyeti üzerine Rumeli fatihi Şehzade Süleyman Paşa'nın Bolayır'daki türbesinin yanına defnedilmiştir. Aziz Ruhu Şâd Olsun.", category: "anma" },
+    {
+        date: "12-03",
+        year: 1921,
+        title: "Şerife Bacı",
+        description: "İnebolu'dan Kastamonu'ya kış şartlarında kağnıyla cephane taşırken kucağındaki bebeği ve mühimmatı korumak isterken donarak şehit oldu. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Milli Mücadele Döneminde Kastamonu'da Kurulan Cemiyetler", url: "https://atamdergi.gov.tr/tam-metin-pdf/790/tur", publisher: "Faruk Söylemez – Atatürk Araştırma Merkezi Dergisi (C. XII, S. 34, 1996)" },
+            { label: "Millî Mücadele Döneminde Kastamonu", url: "https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-69-6_ch01.pdf", publisher: "Ercan Çelebi – TÜBA Tarih Serisi" }
+        ]
+    },
     { date: "12-04", year: 2007, title: "Şehit Sinan Eroğlu", description: "Şırnak Küpeli Dağı'nda pkk terör örgütü mensuplarıyla girilen çatışmada Topçu Yüzbaşı Sinan Eroğlu şehit olmuştur. Aziz Ruhu Şâd Olsun.", category: "anma" },
     {
         date: "12-05",
@@ -378,13 +389,14 @@ window.MILLI_TAKVIM_EVENTS = [
     },
     {
         date: "12-15",
-        year: 1921,
-        title: "Şerife Bacı",
-        description: "İnebolu'dan Kastamonu'ya kış şartlarında kağnıyla cephane taşırken kucağındaki bebeği ve mühimmatı korumak isterken donarak şehit oldu. Aziz Ruhu Şâd Olsun.",
+        year: 2022,
+        title: "Şehit Piyade Komando Üsteğmen Tunahan Yavuz",
+        description: "Pençe-Kilit Operasyonu bölgesinde 5 Aralık 2022 tarihinde bölücü terör örgütü PKK tarafından tuzaklanan EYP'nin infilak etmesi sonucu ağır yaralanan ve Gülhane Eğitim ve Araştırma Hastanesi'nde tedavi görürken tüm müdahalelere rağmen kurtarılamayarak 15 Aralık 2022 tarihinde şehit düşen kahraman askerimiz Piyade Komando Üsteğmen Tunahan Yavuz. Aziz Ruhu Şâd Olsun.",
         category: "anma",
         sources: [
-            { label: "Milli Mücadele Döneminde Kastamonu'da Kurulan Cemiyetler", url: "https://atamdergi.gov.tr/tam-metin-pdf/790/tur", publisher: "Faruk Söylemez – Atatürk Araştırma Merkezi Dergisi (C. XII, S. 34, 1996)" },
-            { label: "Millî Mücadele Döneminde Kastamonu", url: "https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-69-6_ch01.pdf", publisher: "Ercan Çelebi – TÜBA Tarih Serisi" }
+            { label: "Acı Kaybımız: P. Komd. Ütğm. Tunahan Yavuz", url: "https://iibf.bartin.edu.tr/haberler/aci-kaybimiz--p.-komd.-utgm.-tunahan-yavuz.html", publisher: "Bartın Üniversitesi İktisadi ve İdari Bilimler Fakültesi" },
+            { label: "Piyade Kom. Üsteğmen Tunahan Yavuz", url: "https://tumsadbursa.org.tr/sehitler/1600/piyade-kom-ustegmen-tunahan-yavuz", publisher: "TÜMSAD Bursa" },
+            { label: "Şehit Piyade Komando Üsteğmen Tunahan Yavuz, Bursa'da son yolculuğuna uğurlandı", url: "https://www.aa.com.tr/tr/gundem/sehit-piyade-komando-ustegmen-tunahan-yavuz-bursada-son-yolculuguna-ugurlandi/2765562", publisher: "Anadolu Ajansı" }
         ]
     },
     {
