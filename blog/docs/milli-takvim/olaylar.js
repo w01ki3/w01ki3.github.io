@@ -413,14 +413,24 @@ window.MILLI_TAKVIM_EVENTS = [
         date: "12-18",
         year: 2002,
         title: "Necip Hablemitoğlu",
-        description: "Tarihçi ve akademisyen Dr. Necip Hablemitoğlu evinin önünde uğradığı suikast sonucu şehit edildi. Aziz Ruhu Şâd Olsun.",
+        description: "Tarihçi ve akademisyen Doç. Dr. Necip Hablemitoğlu evinin önünde uğradığı suikast sonucu şehit edildi. Aziz Ruhu Şâd Olsun.",
         category: "anma",
         sources: [
             { label: "Hablemitoğlu suikastının üzerinden 22 yıl geçti", url: "https://www.aa.com.tr/tr/gundem/hablemitoglu-suikastinin-uzerinden-22-yil-gecti/3426512", publisher: "Anadolu Ajansı (Abdullah Sarıca) – 18 Aralık 2024" },
             { label: "Hablemitoğlu suikastının üzerinden 23 yıl geçti (İnfografik)", url: "https://www.aa.com.tr/tr/info/infografik/49286", publisher: "Anadolu Ajansı – 18 Aralık 2025" },
         ]
     },
-    { date: "12-19", year: 2009, title: "Ali Tatar", description: "Kumpas davaları sürecinde haksızlığa uğrayarak hayatına son veren Deniz Yarbay Ali Tatar. Aziz Ruhu Şâd Olsun.", category: "anma" },
+    {
+        date: "12-19",
+        year: 2009,
+        title: "Yarbay Ali Tatar",
+        description: "FETÖ kumpası ile 5 Aralık 2009'da tutuklanarak Hasdal Askerî Cezaevi'ne konulan, 16 Aralık'ta tahliye edilmesine karşın savcının itirazı üzerine hakkında yeniden tutuklama kararı çıkarılan Deniz Eğitim ve Öğretim Komutanlığı'nda görevli Yarbay Ali Tatar, lojmanında teslim alınmak istenirken geride bir veda mektubu bırakarak 19 Aralık 2009'da hayatına son verdi. Yıllar sonra kumpas olduğu yargı kararlarıyla ortaya konulan bu sürecin mağduru olan Yarbay Ali Tatar'ın adı, 2020'de Çankaya'daki bir parka verildi. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Ali Tatar (Deniz Öğretmen Yarbay)", url: "https://www.kumpasder.net/ali-tatar-dz-ogr-yarbay/", publisher: "Kumpas Mağdurları Derneği (KUMPASDER)" },
+            { label: "25 Soruda Yarbay Ali Tatar'ı Ölüme Götüren Kumpas", url: "https://yarbayalitatar.com.tr/25-soruda-yarbay-ali-tatari-olume-goturen-kumpas/", publisher: "Yarbay Ali Tatar Resmî Anma Sitesi" }
+        ]
+    },
     {
         date: "12-21",
         year: 2016,
@@ -436,7 +446,7 @@ window.MILLI_TAKVIM_EVENTS = [
     {
         date: "12-22",
         year: 1914,
-        title: "Sarıkamış Şehitlerini Anma",
+        title: "Sarıkamış Şehitleri",
         description: "Sarıkamış Harekâtı’nda ağır kış şartları ve donarak şehit düşen binlerce vatan evladını rahmet ve minnetle anıyoruz. Aziz Ruhları Şâd Olsun.",
         category: "anma",
         sources: [
@@ -461,7 +471,7 @@ window.MILLI_TAKVIM_EVENTS = [
         date: "12-26",
         year: 1997,
         title: "Cahit Arf",
-        description: "Cebir ve sayılar teorisi alanındaki çalışmalarıyla dünyaca ün kazanan, 'Arf Değişmezi' ve 'Hasse-Arf Teoremi'ne adını veren Türk matematikçisi Cahit Arf vefat etti.",
+        description: "Cebir ve sayılar teorisi alanındaki çalışmalarıyla dünyaca ün kazanan, 'Arf Değişmezi' ve 'Hasse-Arf Teoremi'ne adını veren Türk matematikçisi Ord. Prof. Dr. Cahit Arf vefat etti.",
         category: "anma",
         sources: [
             { label: "Makine Düşünebilir mi ve Nasıl Düşünebilir? PDF", url: "https://archive.org/download/makine-dusunebilir-mi-ve-nasil-dusunebilir/MakineDusunebilirMiVeNasilDusunebilir.pdf", publisher: "Cahit Arf – Atatürk Üniversitesi Halk Konferansları, 1959" }
