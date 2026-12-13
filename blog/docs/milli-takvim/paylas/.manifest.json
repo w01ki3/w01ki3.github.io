@@ -1,4 +1,8 @@
 {
+  "01-03-2005-piyade-kurmay-albay-alparslan-onder": {
+    "signature": "1b02a582e18eaf7f9fd9f1f75977ab67022fa3dc",
+    "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
+  },
   "01-05-2017-sehit-polis-memuru-fethi-sekin": {
     "signature": "1ba97cfd48288102c4349e335be8eb2c552fc1ee",
     "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
@@ -27,6 +31,10 @@
     "signature": "1863166acffbe62cba621170503f56509384d8d9",
     "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
   },
+  "01-11-1997-sehit-astsubaylar-sait-parlak-ve-bilge-ilhan": {
+    "signature": "1c70979ce929cdf2f861b29464f3812294f06050",
+    "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
+  },
   "01-13-2012-rauf-denktas": {
     "signature": "bfbc785ed5ffec70b119d7e60d41d60fed8f463b",
     "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
@@ -45,6 +53,14 @@
   },
   "01-26-1948-kazim-karabekir": {
     "signature": "8f66f2d6832185d8271355a40908359ec2726411",
+    "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
+  },
+  "01-26-1999-sehit-ismail-demircan-ve-sehit-harun-cihan": {
+    "signature": "823d7eaa834cdc1430c1b8d9bfdba670a613f726",
+    "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
+  },
+  "01-27-2016-sehit-piyade-yuzbasi-yigitcan-ciga": {
+    "signature": "fed7ad22f326fed4643613cfc8014b87e021b251",
     "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
   },
   "01-28-1920-misak-i-millinin-kabulu": {
@@ -241,6 +257,10 @@
   },
   "05-31-1237-sultan-i-alaeddin-keykubad": {
     "signature": "a6790b7c2e1406c9bc06ef802a2c798caff8ce6d",
+    "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
+  },
+  "05-31-2017-sehit-tumgeneral-aydogan-aydin-ve-12-silah-arkadasi": {
+    "signature": "063bfb065594740301b70761de37cc80f154705d",
     "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
   },
   "06-05-1915-ezineli-yahya-cavus": {
@@ -765,6 +785,10 @@
   },
   "12-19-2009-yarbay-ali-tatar": {
     "signature": "5bbaf16aee1361c44e18b02da9754f641265bb61",
+    "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
+  },
+  "12-21-1998-sehit-mehmet-ozturk": {
+    "signature": "2791a9f4e3931d5fc8c01e820ad673e8ea32275c",
     "style": "be7588569764bc6d0cfe46b850db6f18cce6a85e"
   },
   "12-21-2016-bulent-albayrak-ve-16-kahraman": {
