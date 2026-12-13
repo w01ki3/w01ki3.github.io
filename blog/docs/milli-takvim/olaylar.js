@@ -1,4 +1,5 @@
 window.MILLI_TAKVIM_EVENTS = [
+    { date: "01-03", year: 2005, title: "Piyade Kurmay Albay Alparslan Önder", description: "Genelkurmay Başkanlığı Özel Kuvvetler Komutanlığı'nda görev yapan Piyade Kurmay Albay Alparslan Önder (44), geçirdiği beyin kanaması sonucu 3 Ocak 2005 tarihinde vefat etti.", category: "anma" },
     { date: "01-05", year: 2017, title: "Şehit Polis Memuru Fethi Sekin", description: "İzmir Adliyesi'ne PKK terör örgütü tarafından düzenlenen saldırıya karşı çarpışarak büyük bir katliamı önleyen kahraman polis memurumuz Fethi Sekin. Aziz Ruhu Şâd Olsun.", category: "anma" },
     { date: "01-07", year: 1220, title: "Sultan I. İzzeddin Keykavus", description: "Anadolu Selçuklu Devleti'ni deniz ticaretine ve Akdeniz-Karadeniz hakimiyetine açan hükümdar vefat etti.", category: "anma" },
     { date: "01-08", year: 1920, title: "Yahya Kaptan", description: "Gebze ve çevresinde Kuva-yı Millîye teşkilatını kuran Milis Komutanı Yahya Kaptan şehit edildi.", category: "anma" },
@@ -6,11 +7,33 @@ window.MILLI_TAKVIM_EVENTS = [
     { date: "01-09", year: 2022, title: "Şehit Enes Koç", description: "Şanlıurfa'nın Akçakale sınır hattında PKK terör örgütü tarafından döşenen EYP patlaması sonucu şehit düşen kahraman askerimiz Piyade Onbaşı Enes Koç. Aziz Ruhu Şâd Olsun.", category: "anma" },
     { date: "01-10", year: 1921, title: "Birinci İnönü Zaferi", description: "Düzenli Türk ordusu, Yunan kuvvetlerini durdurarak Milli Mücadele’nin ilk askeri zaferini kazandı.", category: "tarih" },
     { date: "01-10", year: 1968, title: "Ali Fuat Cebesoy", description: "Amasya Genelgesi imzacılarından, Batı Cephesi ilk komutanı ve Moskova Sefiri Orgeneral Ali Fuat Cebesoy vefat etti.", category: "anma" },
+    {
+        date: "01-11",
+        year: 1997,
+        title: "Şehit Astsubaylar Sait Parlak ve Bilge İlhan",
+        description: "Hakkâri'nin Çukurca ilçesi Üzümlü bölgesinde 11 Ocak 1997 tarihinde bölücü terör örgütü PKK'ya yönelik yürütülen operasyonda tuzaklanan mayının patlaması sonucu şehit düşen kahraman askerlerimiz Piyade Astsubay Çavuş Sait Parlak ve Deniz Elektrik Astsubay Çavuş Bilge İlhan. Aziz Ruhları Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Kursak – Emekli Tuğgeneral Mustafa Köse", url: "https://www.nergizyayinlari.com/kursak-mustafa-kose-116", publisher: "Nergiz Yayınları" }
+        ]
+    },
     { date: "01-13", year: 2012, title: "Rauf Denktaş", description: "KKTC Kurucu Cumhurbaşkanı, Kıbrıs davasının ve Türk mukavemetinin lideri hayatını kaybetti.", category: "anma" },
     { date: "01-23", year: 2025, title: "Şehit Ufuk Akıncı", description: "Pençe-Kaplan Operasyonu bölgesinde bölücü terör örgütü PKK saldırısı sonucu yaralanarak kaldırıldığı hastanede 23 Ocak 2025 tarihinde şehit düşen kahraman askerimiz İstihkâm Astsubay Üstçavuş Ufuk Akıncı. Aziz Ruhu Şâd Olsun.", category: "anma" },
     { date: "01-24", year: 1993, title: "Uğur Mumcu", description: "Araştırmacı gazeteci ve yazar Uğur Mumcu, Ankara’da bombalı suikast sonucu şehit edildi.", category: "anma" },
     { date: "01-24", year: 2001, title: "Şehit Ali Gaffar Okkan", description: "Diyarbakır'da düzenlenen terör saldırısı sonucu Emniyet Müdürü Ali Gaffar Okkan ve koruma polisleri Mehmet Sepetçi, Sabri Kün, Selahattin Bayüstün, Atilla Durmuş ve Nuri Bozkurt şehit olmuştur. Aziz Ruhları Şâd Olsun.", category: "anma" },
     { date: "01-26", year: 1948, title: "Kâzım Karabekir", description: "Doğu Cephesi Komutanı, Şark Fatihi ve 'Yetimler Babası' Orgeneral Kâzım Karabekir vefat etti.", category: "anma" },
+    {
+        date: "01-26",
+        year: 1999,
+        title: "Şehit İsmail Demircan ve Şehit Harun Cihan",
+        description: "Mardin'in Nusaybin-Ömerli ile Midyat arasındaki dağlık kesimde 26 Ocak 1999 tarihinde bölücü terör örgütü PKK'ya yönelik yürütülen operasyonda çıkan çatışmada şehit düşen kahraman askerlerimiz Hava Savunma Üsteğmen İsmail Demircan ve Uzman Çavuş Harun Cihan. Aziz Ruhları Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Gönüllü Şehit Ağlattı", url: "https://www.hurriyet.com.tr/gundem/gonullu-sehit-aglatti-39060232", publisher: "Hürriyet" },
+            { label: "Hv. Svn. Ütğm. İsmail Demircan", url: "https://www.1993.org.tr/Sehit/hvsvnutgm-ismail-demircan", publisher: "1993'lüler Yardımlaşma ve Dayanışma Derneği" }
+        ]
+    },
+    { date: "01-27", year: 2016, title: "Şehit Piyade Yüzbaşı Yiğitcan Çiğa", description: "Diyarbakır'ın Sur ilçesinde bölücü terör örgütü PKK'ya yönelik yürütülen operasyonda 27 Ocak 2016 tarihinde teröristlerce yapılan silahlı saldırı sonucu şehit düşen kahraman askerimiz Piyade Yüzbaşı Yiğitcan Çiğa. Aziz Ruhu Şâd Olsun.", category: "anma" },
     { date: "01-28", year: 1920, title: "Misak-ı Millî’nin Kabulü", description: "Son Osmanlı Mebusan Meclisi’nde ulusal sınırları belirleyen Misak-ı Millî kararları kabul edildi.", category: "tarih" },
     { date: "01-30", year: 2016, title: "Şehit Selçuk Paker", description: "Diyarbakır'ın Sur ilçesinde bölücü terör örgütü PKK'ya yönelik yürütülen operasyon sırasında çıkan çatışmada şehit düşen kahraman Bordo Bereli askerimiz Jandarma Uzman Çavuş Selçuk Paker. Aziz Ruhu Şâd Olsun.", category: "anma" },
     { date: "01-31", year: 1990, title: "Muammer Aksoy", description: "Atatürkçü Düşünce Derneği kurucusu Prof. Dr. Muammer Aksoy suikast sonucu şehit edildi.", category: "anma" },
@@ -69,6 +92,18 @@ window.MILLI_TAKVIM_EVENTS = [
     { date: "05-28", year: 1919, title: "Havza Genelgesi", description: "Mustafa Kemal Paşa'nın işgallere karşı ilk resmi protesto çağrısı olan Havza Genelgesi yayımlandı.", category: "tarih" },
     { date: "05-29", year: 1453, title: "İstanbul’un Fethi", description: "Fatih Sultan Mehmet komutasındaki Osmanlı ordusu 29 Mayıs 1453’te İstanbul’u fethetti.", category: "tarih" },
     { date: "05-31", year: 1237, title: "Sultan I. Alaeddin Keykubad", description: "Anadolu Selçuklu Devleti'ni en parlak dönemine ulaştıran büyük devlet adamı ve mimar hükümdar vefat etti.", category: "anma" },
+    {
+        date: "05-31",
+        year: 2017,
+        title: "Şehit Tümgeneral Aydoğan Aydın ve 12 Silah Arkadaşı",
+        description: "23. Jandarma Sınır Tümen Komutanı Tümgeneral Aydoğan Aydın'ın da aralarında bulunduğu askerî heyeti taşıyan helikopter, Şenoba Tugay Komutanlığı'ndan kalktıktan yaklaşık üç dakika sonra yüksek gerilim hatlarına takılarak düştü. Bu elim kazada 13 asker şehit oldu. Başından itibaren bizzat yönettiği Büyük Kato operasyonuyla bölücü terör örgütü PKK'ya ağır darbe vuran Tümgeneral Aydoğan Aydın'ın adı, TSK tarafından bu operasyona verildi. Aziz Ruhları Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "TSK: Şırnak'taki helikopter kazasında 13 asker şehit oldu", url: "https://www.aa.com.tr/tr/gunun-basliklari/tsk-sirnaktaki-helikopter-kazasinda-13-asker-sehit-oldu/832078", publisher: "Anadolu Ajansı" },
+            { label: "Şehit Tümgeneral Aydoğan Aydın'ın adı operasyona verildi", url: "https://www.hurriyet.com.tr/gundem/sehit-tumgeneral-aydogan-aydinin-adi-operasyona-verildi-40480123", publisher: "Hürriyet" },
+            { label: "Şırnak Şenoba'da helikopter düştü: 13 şehit", url: "https://www.sozcu.com.tr/sirnak-senobada-helikopter-dustu-13-sehit-wp1876860", publisher: "Sözcü" }
+        ]
+    },
     {
         date: "06-05",
         year: 1915,
@@ -429,6 +464,17 @@ window.MILLI_TAKVIM_EVENTS = [
         sources: [
             { label: "Ali Tatar (Deniz Öğretmen Yarbay)", url: "https://www.kumpasder.net/ali-tatar-dz-ogr-yarbay/", publisher: "Kumpas Mağdurları Derneği (KUMPASDER)" },
             { label: "25 Soruda Yarbay Ali Tatar'ı Ölüme Götüren Kumpas", url: "https://yarbayalitatar.com.tr/25-soruda-yarbay-ali-tatari-olume-goturen-kumpas/", publisher: "Yarbay Ali Tatar Resmî Anma Sitesi" }
+        ]
+    },
+    {
+        date: "12-21",
+        year: 1998,
+        title: "Şehit Mehmet Öztürk",
+        description: "Kuzey Irak'ta bölücü terör örgütü PKK'ya yönelik yürütülen operasyonda 21 Aralık 1998 tarihinde şehit düşen kahraman askerimiz İstihkâm Astsubay Kıdemli Çavuş Mehmet Öztürk. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Şehit Mehmet Öztürk (İ.KD.ÇVŞ. – 21.12.1998 – Kuzey Irak)", url: "https://www.afyonsehitgazi.com/asker-sehitlerimiz/126", publisher: "Afyon Şehit Gazi Derneği" },
+            { label: "Terörle Mücadelede Verdiğimiz Şehitler (1984-2013) listesi", url: "https://21yyte.org/assets/uploads/files/Ter%C3%B6rle%20M%C3%BCcadelede%20Verdi%C4%9Fimiz%20%C5%9Eehitler%20Tarihe%20G%C3%B6re%20S%C4%B1ral%C4%B1(1).pdf", publisher: "Yüzyıl Türkiye Enstitüsü (21yyte)" }
         ]
     },
     {
