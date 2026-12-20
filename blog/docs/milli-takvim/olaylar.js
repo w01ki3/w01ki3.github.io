@@ -467,6 +467,17 @@ window.MILLI_TAKVIM_EVENTS = [
         ]
     },
     {
+        date: "12-20",
+        year: 2022,
+        title: "Hava Pilot Korgeneral Vural Avar",
+        description: "1938 Bitlis doğumlu Hava Pilot Korgeneral Vural Avar, Genelkurmay Genel Plan ve Prensipler Başkanı olarak görev yapmış ve 30 Ağustos 1998'de korgeneral rütbesiyle emekli olmuş bir Türk askeridir. FETÖ kumpası olan 28 Şubat davasında ağırlaştırılmış müebbet hapis cezasına çarptırılan Avar, ilerleyen yaşı ve ağır sağlık sorunlarına (demans) rağmen tutulduğu Sincan F Tipi Cezaevi'nde 20 Aralık 2022'de hayatını kaybetti. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Vural Avar – Hv. Korgeneral", url: "https://www.kumpasder.net/vural-avar-hv-korgeneral/", publisher: "Kumpas Mağdurları Yardımlaşma ve Dayanışma Derneği (KUMPASDER)" },
+            { label: "Emekli Korgeneral Vural Avar ölümünün ikinci yılında mezarı başında anıldı", url: "https://ankahaber.net/haber/detay/emekli_korgeneral_vural_avar_olumunun_ikinci_yilinda_mezari_basinda_anildi_211562", publisher: "Anka Haber Ajansı" }
+        ]
+    },
+    {
         date: "12-21",
         year: 1998,
         title: "Şehit Mehmet Öztürk",
