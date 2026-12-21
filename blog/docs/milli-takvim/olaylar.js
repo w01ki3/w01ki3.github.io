@@ -479,6 +479,17 @@ window.MILLI_TAKVIM_EVENTS = [
     },
     {
         date: "12-21",
+        year: 1963,
+        title: "Kanlı Noel",
+        description: "Kıbrıs'ta 20 Aralık 1963'ü 21 Aralık'a bağlayan gece, Akritas Planı doğrultusunda EOKA militanları ve Rum çetelerin Kıbrıs Türklerine karşı başlattığı ve tarihe 'Kanlı Noel' olarak geçen saldırılar; 364 Kıbrıs Türkü'nün şehit edilmesi, 103 Türk köyünün boşaltılması ve yaklaşık 25 bin kişinin yurdundan edilmesiyle sonuçlandı. Türk Mukavemet Teşkilatı (TMT) ve Kıbrıs Türk halkının direnişiyle durdurulan katliam, 30 Aralık 1963'te imzalanan Yeşil Hat Anlaşması'yla son buldu. Aziz Şehitlerimizin Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Kıbrıs'ta 21 Aralık 1963 Kanlı Noel'i ve Kızılay", url: "https://dergipark.org.tr/tr/pub/cttad/article/266952", publisher: "Ulvi Keser – Çağdaş Türkiye Tarihi Araştırmaları Dergisi, C. XII, S. 24 (2012), ss. 255-304" },
+            { label: "Yeni Belgelerin Işığında Kıbrıs'ta Kanlı Noel", url: "https://tarihtetkikleri.com/index.php/pub/article/view/39", publisher: "S. Alan – Tarih Tetkikleri Dergisi, 2(3), 2024, ss. 63-73" }
+        ]
+    },
+    {
+        date: "12-21",
         year: 1998,
         title: "Şehit Mehmet Öztürk",
         description: "Kuzey Irak'ta bölücü terör örgütü PKK'ya yönelik yürütülen operasyonda 21 Aralık 1998 tarihinde şehit düşen kahraman askerimiz İstihkâm Astsubay Kıdemli Çavuş Mehmet Öztürk. Aziz Ruhu Şâd Olsun.",
