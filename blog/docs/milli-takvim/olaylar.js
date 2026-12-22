@@ -522,6 +522,7 @@ window.MILLI_TAKVIM_EVENTS = [
             { label: "Sarıkamış Harekâtı Esnasında Cephede Yaşananlar ve Anadolu'ya Etkileri PDF", url: "https://dergipark.org.tr/tr/download/article-file/2153413", publisher: "Hümmet Kanal – AÜ DTCF Dergisi, 54/2 (2014)" }
         ]
     },
+    { date: "12-23", year: 1930, title: "Şehit Asteğmen Mustafa Fehmi Kubilay", description: "İzmir'in Menemen ilçesinde Cumhuriyet ve devrim karşıtı ayaklanmaya müdahale ederken şehit edilen öğretmen ve yedek subay Mustafa Fehmi Kubilay. Rahmet ve minnetle anıyoruz. Aziz Ruhu Şâd Olsun.", category: "anma" },
     { date: "12-25", year: 1973, title: "İsmet İnönü", description: "Millî Mücadele'nin Batı Cephesi Komutanı, İnönü Zaferlerinin mimarı ve Türkiye'nin ilk Başbakanı İsmet İnönü vefat etti.", category: "anma" },
     {
         date: "12-26",
