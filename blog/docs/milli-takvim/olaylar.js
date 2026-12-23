@@ -522,7 +522,18 @@ window.MILLI_TAKVIM_EVENTS = [
             { label: "Sarıkamış Harekâtı Esnasında Cephede Yaşananlar ve Anadolu'ya Etkileri PDF", url: "https://dergipark.org.tr/tr/download/article-file/2153413", publisher: "Hümmet Kanal – AÜ DTCF Dergisi, 54/2 (2014)" }
         ]
     },
-    { date: "12-23", year: 1930, title: "Şehit Asteğmen Mustafa Fehmi Kubilay", description: "İzmir'in Menemen ilçesinde Cumhuriyet ve devrim karşıtı ayaklanmaya müdahale ederken şehit edilen öğretmen ve yedek subay Mustafa Fehmi Kubilay. Rahmet ve minnetle anıyoruz. Aziz Ruhu Şâd Olsun.", category: "anma" },
+    {
+        date: "12-23",
+        year: 1930,
+        title: "Şehit Asteğmen Mustafa Fehmi Kubilay",
+        description: "İzmir'in Menemen ilçesinde Cumhuriyet ve devrim karşıtı ayaklanmaya müdahale ederken şehit edilen öğretmen ve yedek subay Mustafa Fehmi Kubilay. Rahmet ve minnetle anıyoruz. Aziz Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Menemen Olayı", url: "https://ataturkansiklopedisi.gov.tr/detay/304/Menemen-Olay%C4%B1", publisher: "Atatürk Araştırma Merkezi (ATAM) – Atatürk Ansiklopedisi" },
+            { label: "TBMM ve Divan-ı Harp Tutanaklarına Göre 'Kubilay Olayı' PDF", url: "https://dergipark.org.tr/tr/download/article-file/800601", publisher: "Barış Ertem – Yalova Sosyal Bilimler Dergisi, sy. 3 (Ekim 2011 – Mart 2012), ss. 99-116" },
+            { label: "Çankırı'da Yayınlanan Gazetelere Göre Menemen Olayı", url: "https://atamdergi.gov.tr/tam-metin/84/tur", publisher: "Atatürk Araştırma Merkezi Dergisi (ATAM)" }
+        ]
+    },
     { date: "12-25", year: 1973, title: "İsmet İnönü", description: "Millî Mücadele'nin Batı Cephesi Komutanı, İnönü Zaferlerinin mimarı ve Türkiye'nin ilk Başbakanı İsmet İnönü vefat etti.", category: "anma" },
     {
         date: "12-26",
