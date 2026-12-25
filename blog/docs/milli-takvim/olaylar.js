@@ -536,6 +536,18 @@ window.MILLI_TAKVIM_EVENTS = [
     },
     { date: "12-25", year: 1973, title: "İsmet İnönü", description: "Millî Mücadele'nin Batı Cephesi Komutanı, İnönü Zaferlerinin mimarı ve Türkiye'nin ilk Başbakanı İsmet İnönü vefat etti.", category: "anma" },
     {
+        date: "12-25",
+        year: 1991,
+        title: "Çetinkaya Mağazası Katliamı",
+        description: "25 Aralık 1991'de İstanbul Bakırköy İstanbul Caddesi'nde izinsiz gösteri yürüyüşü düzenleyen PKK'lı teröristler, Egebank, Kit, Arçelik ve Emlak Bankası ile birlikte Çetinkaya Mağazası'na molotofkokteyli attı. Mağazada çıkan yangında aralarında 2 yaşındaki Merve Gül Bakkal'ın da bulunduğu 12 masum vatandaşımız (8'i kadın) şehit oldu, 14 kişi yaralandı. Şehitlerimiz: Ahmet Çetinkaya, Hasan Dervişoğlu, Merve Gül Bakkal, Sezer Bakkal, Hatice Çelik, Habibe Çelik, Zübeyde Nadir, Şadiye Nadir, Rezzan Seda Kızılkırmızı, Süheyla Kızılkırmızı, Yaver Ağabeyli ve Şengül Aras. Aziz Şehitlerimizin Ruhu Şâd Olsun.",
+        category: "anma",
+        sources: [
+            { label: "Çetinkaya Mağazası Katliamı", url: "https://tr.wikipedia.org/wiki/%C3%87etinkaya_Ma%C4%9Fazas%C4%B1_Katliam%C4%B1", publisher: "Vikipedi" },
+            { label: "Çetinkaya katliamcısı tahliye edildi: Teröristbaşı Öcalan'ın 'sekreteryasında' çalışmıştı", url: "https://www.sozcu.com.tr/cetinkaya-katliamcisi-tahliye-edildi-teroristbasi-ocalan-in-sekreteryasinda-calismisti-p190364", publisher: "Sözcü" },
+            { label: "Çetinkaya faili PKK'lı Çetin Arkaş:'Bizde pişman olmuş bir hal var mı?'", url: "https://www.odatv.com/guncel/cetinkaya-faili-pkkli-cetin-arkastan-pismanlik-sozleri-120152865", publisher: "OdaTV" }
+        ]
+    },
+    {
         date: "12-26",
         year: 1925,
         title: "Miladi Takvimin Kabulü",
