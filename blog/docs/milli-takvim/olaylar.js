@@ -534,7 +534,19 @@ window.MILLI_TAKVIM_EVENTS = [
             { label: "Çankırı'da Yayınlanan Gazetelere Göre Menemen Olayı", url: "https://atamdergi.gov.tr/tam-metin/84/tur", publisher: "Atatürk Araştırma Merkezi Dergisi (ATAM)" }
         ]
     },
-    { date: "12-25", year: 1973, title: "İsmet İnönü", description: "Millî Mücadele'nin Batı Cephesi Komutanı, İnönü Zaferlerinin mimarı ve Türkiye'nin ilk Başbakanı İsmet İnönü vefat etti.", category: "anma" },
+    {
+        date: "12-25",
+        year: 1973,
+        title: "İsmet İnönü",
+        description: "Millî Mücadele'nin Batı Cephesi Komutanı, İnönü Zaferlerinin mimarı ve Türkiye'nin ilk Başbakanı İsmet İnönü vefat etti.",
+        category: "anma",
+        sources: [
+            { label: "İsmet İnönü PDF", url: "https://dergipark.org.tr/tr/download/article-file/2626305", publisher: "Uluğ İğdemir – TTK Belleten, C. 38, S. 149 (1974), ss. 35-40" },
+            { label: "Bir Tarih Göçtü PDF", url: "https://dergipark.org.tr/tr/download/article-file/2626289", publisher: "Afet İnan – TTK Belleten, C. 38, S. 149 (1974), ss. 31-34" },
+            { label: "İsmet İnönü'nün Vefatı ve Yankıları PDF", url: "https://dergipark.org.tr/tr/download/article-file/679960", publisher: "Manisa Celal Bayar Üniversitesi Sosyal Bilimler Dergisi, C. 17, S. 2 (2019)" },
+            { label: "İsmet İnönü PDF", url: "https://dergipark.org.tr/tr/download/article-file/1145358", publisher: "Nusret Baycan – Atatürk Araştırma Merkezi Dergisi, C. 5, S. 15 (1989), ss. 625-638" }
+        ]
+    },
     {
         date: "12-25",
         year: 1991,
