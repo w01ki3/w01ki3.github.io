@@ -594,4 +594,5 @@ window.MILLI_TAKVIM_EVENTS = [
     },
     { date: "12-27", year: 1936, title: "Mehmet Akif Ersoy", description: "İstiklal Marşı şairimiz, vatan ve hürriyet şairi Mehmet Akif Ersoy İstanbul’da vefat etti.", category: "anma" },
     { date: "12-27", year: 1941, title: "Mustafa Çokay", description: "Alaş Orda Hükümeti üyesi, Türkistan Millî Birliği kurucusu ve bağımsızlık meşalesini yakan lider vefat etti.", category: "anma" },
+    { date: "12-30", year: 2022, title: "Sinan Ateş", description: "Hacettepe Üniversitesi Atatürk İlkeleri ve İnkılâp Tarihi Anabilim Dalı öğretim üyesi Doç. Dr. Sinan Ateş, 30 Aralık 2022'de Ankara Çankaya Çukurambar'daki ofisinden çıkarken motosikletli bir suikast timinin silahlı saldırısı sonucu hayatını kaybetti. Aziz Ruhu Şâd Olsun.", category: "anma" },
 ];
